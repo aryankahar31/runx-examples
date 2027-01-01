@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: aryankahar31/runx/setup-runx@main
+      - uses: aryankahar31/setup-runx@ecaa50af51dd0f4f4b0fd0daf44ea0cfa9768a8e # v1.0.0
         with:
           version: 0.7.3
           cache: true
