@@ -5,7 +5,7 @@ Shows how to install Runx and cache `~/.runx/runtimes` in GitHub Actions using t
 ```yaml
 - uses: aryankahar31/setup-runx@v1
   with:
-    version: '0.7.3'
+    version: '0.7.4'
     cache: true
 ```
 

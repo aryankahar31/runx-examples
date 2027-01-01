@@ -6,7 +6,7 @@
 
 Reproducible, CI-tested example projects for [**Runx**](https://github.com/aryankahar31/runx) — *deterministic project runtimes without shell hooks*.
 
-Every example in this repository is validated in GitHub Actions across **Linux, macOS, and Windows** against a published Runx release (`v0.7.3`).
+Every example in this repository is validated in GitHub Actions across **Linux, macOS, and Windows** against a published Runx release (`v0.7.4`).
 
 ## Install Runx
 
