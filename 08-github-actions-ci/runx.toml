@@ -1,0 +1,5 @@
+[runtimes]
+node = "20.11.0"
+
+[run]
+ci = "node -e \"console.log('ci-ok:', process.version)\""

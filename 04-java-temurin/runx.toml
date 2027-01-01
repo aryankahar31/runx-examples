@@ -1,0 +1,5 @@
+[runtimes]
+java = "21"
+
+[run]
+test = "java Main.java"

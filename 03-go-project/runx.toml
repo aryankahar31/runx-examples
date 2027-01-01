@@ -1,0 +1,6 @@
+[runtimes]
+go = "1.22.5"
+
+[run]
+dev = "go run ."
+test = "go test -v ./..."

@@ -1,0 +1,8 @@
+[runtimes]
+node = "20.11.0"
+python = "3.11.9"
+
+[run]
+web = "node packages/web/check.mjs"
+api = "python packages/api/check.py"
+verify = "node packages/web/check.mjs && python packages/api/check.py"

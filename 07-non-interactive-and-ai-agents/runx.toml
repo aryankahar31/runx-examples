@@ -1,0 +1,5 @@
+[runtimes]
+node = "20.11.0"
+
+[run]
+check = "node -e \"console.log('deterministic-subshell:', process.version)\""

@@ -1,0 +1,7 @@
+# Runx manages the pinned Node.js companion runtime for web/docs/asset scripts.
+# rustc and cargo remain managed by rustup.
+[runtimes]
+node = "20.11.0"
+
+[run]
+assets = "node scripts/check-assets.mjs"

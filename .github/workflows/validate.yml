@@ -1,0 +1,73 @@
+name: Validate Examples
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: aryankahar31/runx/setup-runx@main
+        with:
+          version: 0.7.3
+          cache: true
+
+      - name: Verify Runx version
+        shell: bash
+        run: runx --version
+
+      - name: Validate 01-node-zero-config
+        shell: bash
+        working-directory: 01-node-zero-config
+        run: |
+          runx dev
+          runx test
+
+      - name: Validate 02-python-isolated
+        shell: bash
+        working-directory: 02-python-isolated
+        run: |
+          runx dev
+          runx test
+
+      - name: Validate 05-rust-with-web-tooling
+        shell: bash
+        working-directory: 05-rust-with-web-tooling
+        run: runx assets
+
+      - name: Validate 06-polyglot-monorepo
+        shell: bash
+        working-directory: 06-polyglot-monorepo
+        run: runx verify
+
+      - name: Validate 07-non-interactive-and-ai-agents
+        shell: bash
+        working-directory: 07-non-interactive-and-ai-agents
+        run: sh -c 'runx check'
+
+      - name: Validate 08-github-actions-ci
+        shell: bash
+        working-directory: 08-github-actions-ci
+        run: runx ci
+
+      - name: Validate 03-go-project (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        working-directory: 03-go-project
+        run: |
+          runx dev
+          runx test
+
+      - name: Validate 04-java-temurin (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        working-directory: 04-java-temurin
+        run: runx test
