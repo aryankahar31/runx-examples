@@ -1,5 +1,9 @@
 # Runx Examples
 
+[![Validate Examples](https://github.com/aryankahar31/runx-examples/actions/workflows/validate.yml/badge.svg)](https://github.com/aryankahar31/runx-examples/actions/workflows/validate.yml)
+[![GitHub Marketplace: Setup Runx](https://img.shields.io/badge/Marketplace-Setup%20Runx-blue?logo=github-actions)](https://github.com/marketplace/actions/setup-runx)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 Reproducible, CI-tested example projects for [**Runx**](https://github.com/aryankahar31/runx) — *deterministic project runtimes without shell hooks*.
 
 Every example in this repository is validated in GitHub Actions across **Linux, macOS, and Windows** against a published Runx release (`v0.7.3`).
@@ -31,7 +35,7 @@ npx runx-launcher --version
 | [`05-rust-with-web-tooling`](./05-rust-with-web-tooling) | Rust + Node.js | Using Runx to pin companion Node.js build/test tooling in a Rust repo (`rustc`/`cargo` remain managed by `rustup`) |
 | [`06-polyglot-monorepo`](./06-polyglot-monorepo) | Node.js + Python | Multiple runtimes on one isolated child `PATH` from a single `runx.toml` |
 | [`07-non-interactive-and-ai-agents`](./07-non-interactive-and-ai-agents) | Non-interactive shells & AI coding agents | Deterministic execution inside hookless subshells (`sh -c`) + `AGENTS.md` template |
-| [`08-github-actions-ci`](./08-github-actions-ci) | GitHub Actions CI | Reusable CI workflow using `aryankahar31/runx/setup-runx` with cache and `--locked` |
+| [`08-github-actions-ci`](./08-github-actions-ci) | GitHub Actions CI | Reusable CI workflow using [`aryankahar31/setup-runx`](https://github.com/marketplace/actions/setup-runx) with cache and `--locked` |
 
 ## Supported Runtimes
 
