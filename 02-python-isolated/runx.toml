@@ -3,4 +3,4 @@ python = "3.11.9"
 
 [run]
 dev = "python main.py"
-test = "python -c \"import sys; assert sys.version_info[:3] == (3, 11, 9), sys.version; print('PASS', sys.version.split()[0])\""
+test = "python test_main.py"

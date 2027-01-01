@@ -1,5 +1,5 @@
 [runtimes]
-java = "21"
+java = "21.0.5"
 
 [run]
 test = "java Main.java"
